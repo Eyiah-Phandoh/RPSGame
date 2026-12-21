@@ -9,7 +9,7 @@ public class Main {
             System.out.println("========== GAME MENU ==========");
             System.out.println("1. Rock, Paper, Scissors");
             System.out.println("2. Number Guessing Game");
-            System.out.println("3. Quit ");
+            System.out.println("3. Quit");
             System.out.print("Choose a game (1-3): ");
 
             int choice;
